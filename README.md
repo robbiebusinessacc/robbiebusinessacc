@@ -7,7 +7,7 @@ CS @ UMass Amherst · returning software-engineering intern at [Farsight AI](htt
 **[robbiew.dev](https://robbiew.dev)** · **[LinkedIn](https://www.linkedin.com/in/robbiewalmsley/)** · robbie.github@gmail.com
 
 <p align="center">
-  <img alt="Terminal demo: a Python REPL printing Robbie's focus ('making language models reliable enough to ship'), his open-source projects (justllm, MAIF Backtester, AutoRecycle), the libraries he contributes to (TransformerLens, Auto-GPT-Plugins, DocsGPT, pypdf), and his site robbiew.dev" src="assets/terminal.gif" width="720">
+  <img alt="Terminal demo: a Python REPL printing Robbie's focus ('making language models reliable enough to ship'), his open-source projects (justllm, MAIF Backtester, AutoRecycle), the libraries he contributes to (TransformerLens, Auto-GPT-Plugins, DocsGPT, pypdf, circuit-tracer), and his site robbiew.dev" src="assets/terminal.gif" width="720">
 </p>
 
 ## Open-source projects
@@ -18,8 +18,8 @@ CS @ UMass Amherst · returning software-engineering intern at [Farsight AI](htt
 
 ## Merged open-source contributions
 
-- **[TransformerLens](https://github.com/TransformerLensOrg/TransformerLens) & [SAELens](https://github.com/decoderesearch/SAELens) — mechanistic-interpretability libraries** · 4 merged PRs, including fixes for a `bfloat16` conversion crash and a `sample_logits` out-of-vocabulary crash (with the function's first test coverage).
-- **[Auto-GPT-Plugins](https://github.com/Significant-Gravitas/Auto-GPT-Plugins)** · **[DocsGPT](https://github.com/arc53/DocsGPT)** · **[pypdf](https://github.com/py-pdf/pypdf)** — merged contributions to an LLM-agent framework, a retrieval-augmented Q&A app, and a widely used PDF library.
+- **[TransformerLens](https://github.com/TransformerLensOrg/TransformerLens), [SAELens](https://github.com/decoderesearch/SAELens), [circuit-tracer](https://github.com/decoderesearch/circuit-tracer) & [sparsify](https://github.com/EleutherAI/sparsify) — mechanistic-interpretability libraries** · 6 merged PRs, including fixes for a `bfloat16` conversion crash and a `sample_logits` out-of-vocabulary crash (with the function's first test coverage).
+- **[Auto-GPT-Plugins](https://github.com/Significant-Gravitas/Auto-GPT-Plugins)** · **[DocsGPT](https://github.com/arc53/DocsGPT)** · **[AG2](https://github.com/ag2ai/ag2-classic)** · **[pypdf](https://github.com/py-pdf/pypdf)** — merged contributions to an LLM-agent framework, a retrieval-augmented Q&A app, a multi-agent framework, and a widely used PDF library.
 
 ## Stack
 
