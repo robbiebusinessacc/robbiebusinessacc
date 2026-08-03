@@ -19,6 +19,8 @@ CS @ UMass Amherst · returning software-engineering intern at [Farsight AI](htt
 
 ## Merged open-source contributions
 
+- **[HuggingFace PEFT](https://github.com/huggingface/peft) — parameter-efficient fine-tuning** · implemented [KaSA](https://github.com/huggingface/peft/pull/3446) (ICLR 2025) as a fine-tuning method through the library's LoRA-variant framework, which I extended to support it; found and fixed 3 latent bugs through adversarial self-review, and scored the lowest forgetting (0.013) of any LoRA experiment in the maintainer's benchmark.
+- **[Microsoft agent-framework](https://github.com/microsoft/agent-framework) — agent orchestration** · [fixed](https://github.com/microsoft/agent-framework/pull/7218) MCP `header_provider` authentication headers never reaching the streamable-HTTP transport, with a regression test that drives the real MCP transport.
 - **[TransformerLens](https://github.com/TransformerLensOrg/TransformerLens), [SAELens](https://github.com/decoderesearch/SAELens), [circuit-tracer](https://github.com/decoderesearch/circuit-tracer) & [sparsify](https://github.com/EleutherAI/sparsify) — mechanistic-interpretability libraries** · 6 merged PRs, including fixes for a `bfloat16` conversion crash and a `sample_logits` out-of-vocabulary crash (with the function's first test coverage).
 - **[Auto-GPT-Plugins](https://github.com/Significant-Gravitas/Auto-GPT-Plugins)** · **[DocsGPT](https://github.com/arc53/DocsGPT)** · **[AG2](https://github.com/ag2ai/ag2-classic)** · **[pypdf](https://github.com/py-pdf/pypdf)** — merged contributions to an LLM-agent framework, a retrieval-augmented Q&A app, a multi-agent framework, and a widely used PDF library.
 
