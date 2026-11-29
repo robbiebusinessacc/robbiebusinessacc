@@ -10,6 +10,11 @@ CS @ UMass Amherst · returning software-engineering intern at [Farsight AI](htt
   <img alt="Terminal demo: a Python REPL printing Robbie's focus ('making language models reliable enough to ship'), his open-source projects (justllm, MAIF Backtester, AutoRecycle, mc-pvp-bot), the libraries he contributes to (TransformerLens, Auto-GPT-Plugins, DocsGPT, pypdf, circuit-tracer), and his site robbiew.dev" src="assets/terminal.gif" width="720">
 </p>
 
+## Currently
+
+- **Open to AI-engineering internship opportunities.**
+- **Optimizing [obscura](https://github.com/h4ckf0r0day/obscura)**, my favorite headless browser for AI agents — [first PR](https://github.com/h4ckf0r0day/obscura/pull/1718) stops it building a throwaway JS runtime on every new page.
+
 ## Open-source projects
 
 - **[justllm](https://github.com/robbiebusinessacc/justllm)** · [PyPI](https://pypi.org/project/justllm/) — a typed, CI-tested Python library (published to PyPI, with runnable examples and benchmarks) that wraps language-model calls across providers with automatic fallback, prompt caching, context compression, and LLM-as-judge evaluation.
