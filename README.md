@@ -13,7 +13,7 @@ CS @ UMass Amherst · returning software-engineering intern at [Farsight AI](htt
 ## Currently
 
 - **Open to AI-engineering internship opportunities.**
-- **Optimizing [obscura](https://github.com/h4ckf0r0day/obscura)**, my favorite headless browser for AI agents — performance work on its Rust + V8 core, with in-page WebSockets and accessibility-tree support [in review](https://github.com/h4ckf0r0day/obscura/pulls?q=is%3Apr+author%3Arobbiebusinessacc+is%3Aopen).
+- **Making [obscura](https://github.com/h4ckf0r0day/obscura), my favorite headless browser, faster** (15 PRs merged so far).
 
 ## Open-source projects
 
@@ -25,7 +25,6 @@ CS @ UMass Amherst · returning software-engineering intern at [Farsight AI](htt
 ## Merged open-source contributions
 
 - **[HuggingFace PEFT](https://github.com/huggingface/peft) — parameter-efficient fine-tuning** · implemented [KaSA](https://github.com/huggingface/peft/pull/3446) (ICLR 2025) as a fine-tuning method through the library's LoRA-variant framework, which I extended to support it; found and fixed 3 latent bugs through adversarial self-review, and scored the lowest forgetting (0.013) of any LoRA experiment in the maintainer's benchmark.
-- **[obscura](https://github.com/h4ckf0r0day/obscura) — headless browser for AI agents** · [15 merged PRs](https://github.com/h4ckf0r0day/obscura/pulls?q=is%3Apr+author%3Arobbiebusinessacc+is%3Amerged) cutting per-navigation and CDP overhead in the Rust + V8 core, including keeping V8's read-only heap alive between navigations, computing `innerText` in one native call, and skipping selector scans for tags a document never held.
 - **[Microsoft agent-framework](https://github.com/microsoft/agent-framework) — agent orchestration** · [fixed](https://github.com/microsoft/agent-framework/pull/7218) MCP `header_provider` authentication headers never reaching the streamable-HTTP transport, with a regression test that drives the real MCP transport.
 - **[TransformerLens](https://github.com/TransformerLensOrg/TransformerLens), [SAELens](https://github.com/decoderesearch/SAELens), [circuit-tracer](https://github.com/decoderesearch/circuit-tracer), [sparsify](https://github.com/EleutherAI/sparsify) & [delphi](https://github.com/EleutherAI/delphi) — mechanistic-interpretability libraries** · 8 merged PRs, including fixes for a `bfloat16` conversion crash and a `sample_logits` out-of-vocabulary crash (with the function's first test coverage).
 - **[Auto-GPT-Plugins](https://github.com/Significant-Gravitas/Auto-GPT-Plugins)** · **[DocsGPT](https://github.com/arc53/DocsGPT)** · **[AG2](https://github.com/ag2ai/ag2-classic)** · **[pypdf](https://github.com/py-pdf/pypdf)** — merged contributions to an LLM-agent framework, a retrieval-augmented Q&A app, a multi-agent framework, and a widely used PDF library.
