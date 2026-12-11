@@ -82,7 +82,7 @@
 [5.915, "o", "t"]
 [5.95, "o", "o"]
 [6.05, "o", "\r\n"]
-[6.65, "o", "\u001b[33m['TransformerLens', 'Auto-GPT-Plugins', 'DocsGPT', 'pypdf', 'circuit-tracer']\u001b[0m\r\n"]
+[6.65, "o", "\u001b[33m['PEFT', 'obscura', 'agent-framework', 'DocsGPT', 'TransformerLens']\u001b[0m\r\n"]
 [6.83, "o", "\u001b[34m>>>\u001b[0m "]
 [6.865, "o", "r"]
 [6.9, "o", "o"]

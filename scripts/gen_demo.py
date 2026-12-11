@@ -63,7 +63,7 @@ show(f"{GOLD}'making language models reliable enough to ship'{RESET}")
 type_cmd(PY, "robbie.open_source")
 show(f"{GOLD}['justllm', 'MAIF Backtester', 'AutoRecycle', 'mc-pvp-bot']{RESET}")
 type_cmd(PY, "robbie.contributes_to")
-show(f"{GOLD}['TransformerLens', 'Auto-GPT-Plugins', 'DocsGPT', 'pypdf', 'circuit-tracer']{RESET}")
+show(f"{GOLD}['PEFT', 'obscura', 'agent-framework', 'DocsGPT', 'TransformerLens']{RESET}")
 type_cmd(PY, "robbie.site")
 show(f"{GOLD}'https://robbiew.dev'{RESET}")
 t += END_HOLD
