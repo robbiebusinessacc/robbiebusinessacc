@@ -13,7 +13,7 @@ CS @ UMass Amherst · returning software-engineering intern at [Farsight AI](htt
 ## Currently
 
 - **Open to AI-engineering internship opportunities.**
-- **Making [obscura](https://github.com/h4ckf0r0day/obscura), my favorite headless browser, faster** (15 PRs merged so far).
+- **Making [obscura](https://github.com/h4ckf0r0day/obscura), my favorite headless browser, faster** (14 PRs merged so far).
 
 ## Open-source projects
 
