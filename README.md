@@ -12,8 +12,8 @@ CS @ UMass Amherst · returning software-engineering intern at [Farsight AI](htt
 
 ## Currently
 
+- **Working on speeding up AI agent tools: [obscura](https://github.com/h4ckf0r0day/obscura) (headless browser) and [sculta](https://github.com/wrong-nebula/sculta) (headless Blender alternative).**
 - **Open to AI-engineering internship opportunities.**
-- **Making [obscura](https://github.com/h4ckf0r0day/obscura), my favorite headless browser, faster** (14 PRs merged so far).
 
 ## Open-source projects
 
